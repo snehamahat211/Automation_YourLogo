@@ -5,6 +5,8 @@ import org.testng.annotations.Test;
 public class check extends BaseTests {
     @Test
     public void data(){
+        loginpage.sendusername("standard_user");
+        loginpage.sendpass("secret_sauce");
         loginpage.clicklogin();
 
     }
