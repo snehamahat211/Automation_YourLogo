@@ -27,14 +27,12 @@ public class Loginpage {
     public void sendpass(String passwordsend){
         wait.until(ExpectedConditions.elementToBeClickable(password)).sendKeys(passwordsend);
     }
-
-    public void clicklogin(){
+    public Secondpage clicklogin()
+    {
         WebElement loginElement=wait.until(ExpectedConditions.elementToBeClickable(login));
         loginElement.click();
+        return new Secondpage(driver);
     }
-
-
-
 
 
 }
